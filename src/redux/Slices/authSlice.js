@@ -1,7 +1,8 @@
 import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
 import axios from "axios";
 
-const BASE_URL = "http://hospital.51development.shop/api";
+//govind
+const BASE_URL = "https://api.allorigins.win/get?url=http://hospital.51development.shop/api";
 const token = localStorage.getItem("token");
 const clinic_id = localStorage.getItem("clinic_id");
 
